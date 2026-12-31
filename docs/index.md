@@ -86,6 +86,8 @@ if (shop::buy(state.wallet, files.book, offer) == shop::Result::Ok) giveItem(off
 
 `assets/ui/shop_window.ui` shows the money and one row per offer. Fill its view model every frame with `shop::fill(vm, wallet, files, ctx.strings)`, set `vm.open`, and handle the `shop.buy` action: the action's list index is the offer.
 
+A button press reaches only this PC: send it to the simulation as a command (`mealkit::sim::sendCommand`, the row number in it) and act on it in `World::step()`, so every player sees the same result.
+
 ## Version history
 
 - 0.1.0: first version
