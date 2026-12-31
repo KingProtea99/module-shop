@@ -14,6 +14,7 @@ MEALKIT_STRUCT(RowVm) {
     MEALKIT_FIELD(std::string, price, {}, "Price, \"30 gold\"");
     MEALKIT_FIELD(std::string, stock, {}, "Left, \"x3\" (empty: any number)");
     MEALKIT_FIELD(u32, index, 0, "Offer number");
+    MEALKIT_FIELD(bool, blocked, false, "Can't be done now (shown dimmed)");
     MEALKIT_FIELD(bool, can, false, "Can be bought now");
     MEALKIT_FIELD(bool, soldOut, false, "None left");
 };
@@ -49,6 +50,7 @@ inline void fill(ShopVm& vm, const Wallet& wallet, const Files& files, const Str
         row.index = i;
         row.soldOut = rest == 0;
         row.can = canBuy(wallet, files.book, i) == Result::Ok;
+        row.blocked = !row.can;
     }
 }
 

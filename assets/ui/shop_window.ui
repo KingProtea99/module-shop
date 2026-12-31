@@ -53,6 +53,7 @@ board shop_window 1920 1080
           content {title}
           fontSize 24
           color #FFFFFF
+          when {blocked} color #FFFFFF70
         end
         text stock
           content {stock}

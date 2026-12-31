@@ -127,16 +127,14 @@ bool act(Context& c, Shop& s, u32 slot, u32 action, f32 amount) {
         const u32 n = static_cast<u32>(amount);
         const bool done = action == kEarn ? earn(s.wallet, currency, n) : spend(s.wallet, currency, n);
         if (done) tell(action == kEarn ? kEarned : kSpent, files.currencies[currency], n);
-        else if (action == kSpend) tell(kRefused, files.currencies[currency], n);
+        else if (action == kSpend) tell(kRefused, files.currencies[currency], 1);
         return done;
     }
     case kBuy:
     case kSell: {
         if (offer == kNone) return false;
         const Result r = action == kBuy ? buy(s.wallet, files.book, offer) : sell(s.wallet, files.book, offer);
-        const Offer& o = files.book.offer[offer];
-        if (r != Result::Ok) tell(kRefused, files.offers[offer], 1);
-        else tell(action == kBuy ? kBought : kSold, files.offers[offer], action == kBuy ? o.price : o.sellPrice);
+        tell(r != Result::Ok ? kRefused : action == kBuy ? kBought : kSold, files.offers[offer], 1);
         return r == Result::Ok;
     }
     case kRestock:

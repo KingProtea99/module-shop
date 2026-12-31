@@ -1,4 +1,4 @@
-# Example offers: copy to your project's assets/shop/ and edit.
+# Example offers: copy to your project's assets/shop/ and edit. (Kept under docs/ so a game does not read it by itself.)
 @format shop 1
 
 offer potion

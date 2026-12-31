@@ -12,7 +12,7 @@ Money, prices and limited stock, for a village trader, a shop between rounds or 
 tools\module.ps1 add -Project <your project> shop
 ```
 
-Copy `modules/shop/assets/shop/camp.shop` to your project's `assets/shop/` and edit it.
+Copy `modules/shop/docs/examples/camp.shop` to your project's `assets/shop/` and edit it.
 
 ## Writing offers
 
@@ -56,7 +56,7 @@ Under `kind Pawn` instead, each player has their own money and stock.
 
 | | Names |
 |---|---|
-| Events | `earned`, `spent`, `bought`, `sold`, `refused`. `from` picks an offer or a currency |
+| Events | `earned`, `spent`, `bought`, `sold`, `refused`. `from` picks an offer or a currency. A row's amount is multiplied by the money for `earned` and `spent`, by 1 for the others |
 | Actions | `earn`, `spend` (with a currency, amount), `buy`, `sell`, `restock` (with an offer; `restock` with a currency restocks all its offers) |
 
 A flow row that pays for a finished quest:
