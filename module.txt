@@ -1,0 +1,15 @@
+# MealKit source module (docs/MODULES.md in the engine). Read by the engine build and tools\module.ps1.
+@format module 1
+name shop
+version 0.1.0
+engine 0.9.74
+title Shop
+summary Money, prices and limited stock: buy and sell from a list written as text
+category world
+features Offers written as text, no code | Up to 4 currencies | Limited stock and selling back | Ready-made shop screen
+summary.ko 돈, 가격, 한정 수량: 글로 쓴 목록에서 사고파는 상점
+features.ko 코드 없이 글로 쓰는 상품 | 화폐 4종까지 | 한정 수량과 되팔기 | 바로 쓰는 상점 화면
+tags gameplay economy store currency ui
+icon gameplay
+requires sim 0.1
+with inventory loot

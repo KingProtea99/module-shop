@@ -1,0 +1,18 @@
+# Example offers: copy to your project's assets/shop/ and edit.
+@format shop 1
+
+offer potion
+  title Potion
+  price 30
+  sellPrice 10
+
+offer sword
+  title Iron sword
+  price 120
+  stock 1
+
+offer charm
+  title Lucky charm
+  price 3
+  currency gem
+  stock 3

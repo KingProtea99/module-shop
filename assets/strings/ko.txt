@@ -1,0 +1,4 @@
+# Shop module text (Korean)
+@format strings 1
+shop.title = 상점
+shop.soldOut = 품절

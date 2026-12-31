@@ -1,0 +1,4 @@
+# Shop module text. Read under the project's assets/strings/en.txt: a project line with the same key wins.
+@format strings 1
+shop.title = Shop
+shop.soldOut = Sold out

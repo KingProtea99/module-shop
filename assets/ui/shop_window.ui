@@ -1,0 +1,76 @@
+# MealKit UI (hand-written): money and the offers with a Buy button each (shop module).
+#   use shop modules/shop/ui/shop_window.ui
+# View model: shop::ShopVm (modules/shop/view/ShopView.h). Action: shop.buy (the action's list index is the row).
+# Text: modules/shop/strings (a project line with the same key wins).
+@format ui 1
+board shop_window 1920 1080
+  navigation
+  frame window
+    pos 610 180
+    size 700 hug
+    constraints center center
+    visible open
+    layout column
+    gap 16
+    padding 28 32
+    fill #000000D0
+    radius 16
+    frame head
+      size fill hug
+      layout row
+      align center
+      gap 16
+      text title
+        size fill hug
+        key shop.title
+        fontSize 36
+        color #FFFFFF
+      end
+      text money
+        content {money}
+        fontSize 26
+        color #FFD27A
+      end
+    end
+    frame rows
+      size fill hug
+      layout column
+      gap 8
+      list rows
+      frame row
+        size fill 56
+        layout row
+        align center
+        gap 16
+        padding 0 16
+        fill #FFFFFF14
+        radius 10
+        button shop.buy
+        on hover fill #FFFFFF28
+        on focus stroke 2 #FFD86A
+        text label
+          size fill hug
+          content {title}
+          fontSize 24
+          color #FFFFFF
+        end
+        text stock
+          content {stock}
+          fontSize 20
+          color #FFFFFFB0
+        end
+        text gone
+          key shop.soldOut
+          visible soldOut
+          fontSize 20
+          color #FF8A80
+        end
+        text price
+          content {price}
+          fontSize 24
+          color #FFD27A
+        end
+      end
+    end
+  end
+end
