@@ -1,7 +1,7 @@
 # MealKit source module (docs/MODULES.md in the engine). Read by the engine build and tools\module.ps1.
 @format module 1
 name shop
-version 0.1.1
+version 0.1.2
 engine 0.9.74
 title Shop
 summary Money, prices and limited stock: buy and sell from a list written as text
