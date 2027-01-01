@@ -2,9 +2,9 @@
 
 Money, prices and limited stock, for a village trader, a shop between rounds or an upgrade counter. You write the offers as text; the module keeps the money and the stock, and tells your game what was bought.
 
-- Version 0.1.0, engine 0.9.74 or later, requires the `sim` engine module
+- Version 0.1.1, engine 0.9.74 or later, requires the `sim` engine module
 - State: `shop::Wallet`
-- Code: `sim/Shop.h` (rules), `sim/ShopSystem.cpp` (registered system), `view/ShopView.h` (screen)
+- Code: `sim/Shop.h` (rules), `sim/ShopSystem.cpp` (registered system), `view/ShopView.h` (screen), `editor/Demo.cpp` (demo in the editor)
 
 ## Adding
 
