@@ -92,5 +92,6 @@ A button press reaches only this PC: send it to the simulation as a command (`me
 
 ## Version history
 
+- 0.1.3: the game text in Japanese, Chinese (Simplified and Traditional), Spanish, French, German and Brazilian Portuguese (machine translated)
 - 0.1.2: the docs say what a respawn resets on `kind Pawn`, and how to keep it
 - 0.1.0: first version
